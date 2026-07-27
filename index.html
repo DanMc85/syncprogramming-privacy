@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy | SyncProgramming Order Utility</title>
+  <meta
+    name="description"
+    content="Privacy policy for SyncProgramming.com Order Processing Utility - iPad Edition.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f4f6f8;
+      --surface: #ffffff;
+      --text: #18212b;
+      --muted: #52606d;
+      --accent: #0078d4;
+      --border: #d9e0e7;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101214;
+        --surface: #1b1e21;
+        --text: #f2f4f7;
+        --muted: #b4bdc6;
+        --accent: #4da3e6;
+        --border: #343a40;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(900px, calc(100% - 32px));
+      margin: 40px auto;
+      padding: clamp(24px, 5vw, 56px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgb(0 0 0 / 10%);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.35rem;
+    }
+
+    p,
+    li {
+      max-width: 74ch;
+    }
+
+    .subtitle,
+    .effective-date {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    code {
+      padding: 0.1em 0.3em;
+      border-radius: 4px;
+      background: var(--background);
+      font-size: 0.94em;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        SyncProgramming.com Order Processing Utility - iPad Edition
+      </p>
+      <p class="effective-date"><strong>Effective date:</strong> July 27, 2026</p>
+    </header>
+
+    <p>
+      This policy explains how the private SyncProgramming.com Order Processing Utility -
+      iPad Edition (the “App”) processes information. The App is an internal business tool
+      intended only for authorized SyncProgramming.com personnel. It is not an advertising,
+      analytics, or consumer-tracking product.
+    </p>
+
+    <h2>Information the App processes</h2>
+    <p>The App may process the following information when required for an authorized workflow:</p>
+    <ul>
+      <li>
+        Microsoft account information, such as the selected account identity, tenant identity,
+        display name, email address, and role binding used for OneDrive or email.
+      </li>
+      <li>
+        Business and order information, including customer name, customer email address, order
+        number, order status, product selections, notes, vehicle details, and vehicle
+        identification numbers (VINs).
+      </li>
+      <li>
+        Vehicle and programming information, including Ford As-Built files, FORScan files, UCDS
+        files, decoder definitions, checksums, File Matcher information, and generated programming
+        artifacts.
+      </li>
+      <li>
+        Operational information needed to validate or resume a workflow, such as file hashes,
+        Microsoft OneDrive item identifiers and version tags, local job state, error information,
+        and application logs.
+      </li>
+    </ul>
+
+    <h2>How information is obtained</h2>
+    <p>Information may enter the App through:</p>
+    <ul>
+      <li>files and order records stored in the authorized Microsoft OneDrive account;</li>
+      <li>files selected by the operator through the iPadOS document picker or share interface;</li>
+      <li>information entered or confirmed by the operator;</li>
+      <li>
+        operator-initiated vehicle lookups from Ford Motorcraft or FordPartsGiant, including the
+        human-entered CAPTCHA required by Ford Motorcraft; and
+      </li>
+      <li>files and results generated locally by the App.</li>
+    </ul>
+
+    <h2>How information is used</h2>
+    <p>The App uses information only to perform authorized business functions, including:</p>
+    <ul>
+      <li>loading and organizing orders;</li>
+      <li>retrieving and validating vehicle information;</li>
+      <li>matching, decoding, comparing, editing, and generating vehicle-programming files;</li>
+      <li>calculating and validating checksums;</li>
+      <li>publishing verified order files to the authorized OneDrive account;</li>
+      <li>preparing and submitting customer order email through Microsoft Graph; and</li>
+      <li>providing local diagnostics, recovery, and workflow continuity.</li>
+    </ul>
+
+    <h2>Microsoft 365 and account access</h2>
+    <p>
+      The App uses delegated Microsoft authentication. One Microsoft account role may be used for
+      OneDrive file access and another role may be used for email. Each role is bound to the exact
+      account selected by the operator. Authentication tokens are handled by Microsoft
+      Authentication Library and stored using Apple Keychain; the App does not contain a Microsoft
+      client secret.
+    </p>
+    <p>
+      OneDrive and email operations occur only after an authorized operator connects the applicable
+      account and initiates or approves the workflow. Microsoft processes information according to
+      the terms and privacy practices governing the connected Microsoft 365 tenant.
+    </p>
+
+    <h2>Third-party services and disclosure</h2>
+    <p>
+      The App does not sell personal information and does not disclose it for behavioral
+      advertising or cross-app tracking. Information is transmitted only when needed for an
+      operator-requested function:
+    </p>
+    <ul>
+      <li>
+        Microsoft identity and Microsoft Graph services provide authentication, OneDrive storage,
+        and email submission.
+      </li>
+      <li>
+        Ford Motorcraft receives a requested VIN and CAPTCHA response when the operator retrieves
+        Ford As-Built data.
+      </li>
+      <li>
+        FordPartsGiant may receive a validated Ford or Lincoln VIN when the operator requests
+        supplemental vehicle information.
+      </li>
+      <li>
+        Customer email content and validated attachments are disclosed to the recipients selected
+        for that order.
+      </li>
+      <li>
+        Files are disclosed to another application or document provider only when the operator
+        explicitly chooses an export, open, or share action.
+      </li>
+    </ul>
+
+    <h2>Storage and retention</h2>
+    <p>
+      The App stores working data in its iPadOS application sandbox and stores Microsoft
+      authentication material through Apple Keychain. Published order files, order source files,
+      email, and audit records may remain in the connected Microsoft 365 tenant according to the
+      business account’s retention and deletion settings.
+    </p>
+    <p>
+      App-private caches, downloaded files, workflow state, imported definitions, and logs are
+      retained only as needed for operation, validation, recovery, or repeat use and are subject to
+      the App’s bounded cleanup policies. Logs are not uploaded automatically. A shared log is
+      bounded and redacted before an explicit email or OneDrive action.
+    </p>
+    <p>
+      Removing the App deletes its application container as governed by iPadOS, but it does not
+      remove files or messages already stored in Microsoft 365 or copies explicitly exported to
+      another location. Disconnecting a Microsoft role removes the App’s local role binding;
+      account and tenant administrators control Microsoft-side retention and access.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      The App uses iPadOS sandboxing and Data Protection, Apple Keychain, encrypted network
+      connections, delegated least-privilege Microsoft permissions, bounded file parsing,
+      cryptographic content hashes, version checks, checksum validation, staged publication, and
+      reopen verification. No transmission or storage system can be guaranteed completely secure,
+      but the App is designed to stop rather than publish programming data whose identity or
+      integrity cannot be verified.
+    </p>
+
+    <h2>Advertising, analytics, and tracking</h2>
+    <p>
+      The App does not include advertising, third-party behavioral analytics, or cross-app
+      tracking. It does not use information to build advertising profiles.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The App is an internal business utility and is not directed to children. It is not intended
+      for use by anyone under 18.
+    </p>
+
+    <h2>Your choices and requests</h2>
+    <p>An authorized operator may:</p>
+    <ul>
+      <li>disconnect either Microsoft account role in the App’s Settings;</li>
+      <li>delete or manage files and messages through the applicable Microsoft 365 account;</li>
+      <li>remove exported files from their chosen storage provider;</li>
+      <li>remove the App to clear its app-private container; and</li>
+      <li>contact SyncProgramming.com for access, correction, retention, or deletion assistance.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      This policy may be updated when the App’s features, service providers, or data practices
+      change. The effective date above identifies the current version.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions or requests concerning this policy may be sent to
+      <a href="mailto:Contact@SyncProgramming.com">Contact@SyncProgramming.com</a>.
+    </p>
+
+    <footer>
+      <p>© 2026 SyncProgramming.com. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
