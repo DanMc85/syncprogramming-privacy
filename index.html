@@ -104,7 +104,7 @@
       <p class="subtitle">
         SyncProgramming.com Order Processing Utility - iPad Edition
       </p>
-      <p class="effective-date"><strong>Effective date:</strong> July 27, 2026</p>
+      <p class="effective-date"><strong>Effective date:</strong> August 8, 2026</p>
     </header>
 
     <p>
@@ -120,6 +120,10 @@
       <li>
         Microsoft account information, such as the selected account identity, tenant identity,
         display name, email address, and role binding used for OneDrive or email.
+      </li>
+      <li>
+        Ford account session cookies issued after an operator completes Ford's own sign-in page.
+        The App does not read, receive, or store the operator's Ford password.
       </li>
       <li>
         Business and order information, including customer name, customer email address, order
@@ -147,6 +151,10 @@
       <li>
         operator-initiated vehicle lookups from Ford Motorcraft or FordPartsGiant, including the
         human-entered CAPTCHA required by Ford Motorcraft; and
+      </li>
+      <li>
+        Ford's own sign-in page when a protected As-Built download requires an existing Ford
+        account session;
       </li>
       <li>files and results generated locally by the App.</li>
     </ul>
@@ -193,6 +201,11 @@
         Ford As-Built data.
       </li>
       <li>
+        Ford Service Info and Motorcraft receive only the cookies they issued for their respective
+        website origin when the App retries an operator-requested As-Built download. The App does
+        not send Ford credentials to the developer or to another service.
+      </li>
+      <li>
         FordPartsGiant may receive a validated Ford or Lincoln VIN when the operator requests
         supplemental vehicle information.
       </li>
@@ -214,9 +227,11 @@
     <h2>Storage and retention</h2>
     <p>
       The App stores working data in its iPadOS application sandbox and stores Microsoft
-      authentication material through Apple Keychain. Published order files, order source files,
-      email, and audit records may remain in the connected Microsoft 365 tenant according to the
-      business account’s retention and deletion settings.
+      authentication material through Apple Keychain. Ford session cookies are stored separately
+      through Apple Keychain with this-device-only protection and are used only for the matching
+      Ford website origin. Published order files, order source files, email, and audit records may
+      remain in the connected Microsoft 365 tenant according to the business account’s retention
+      and deletion settings.
     </p>
     <p>
       App-private caches, downloaded files, workflow state, imported definitions, and logs are
@@ -257,6 +272,7 @@
     <p>An authorized operator may:</p>
     <ul>
       <li>disconnect either Microsoft account role in the App’s Settings;</li>
+      <li>sign out of Ford in Settings to remove the App's saved Ford sessions and embedded-browser cookies;</li>
       <li>delete or manage files and messages through the applicable Microsoft 365 account;</li>
       <li>remove exported files from their chosen storage provider;</li>
       <li>remove the App to clear its app-private container; and</li>
