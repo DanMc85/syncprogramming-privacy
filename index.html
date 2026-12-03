@@ -304,8 +304,8 @@
         order records. These can include customer names and email addresses, order numbers and
         statuses, purchase and transaction details, product selections, notes, vehicle details and
         VINs, As-Built files, and generated programming files. It does not take payments or request
-        payment card or bank account numbers. It uses this information to load and fulfill orders and to
-        look up, match, decode, compare, validate, or generate vehicle files. It also keeps
+        payment card or bank account numbers. It uses this information to load and fulfill orders
+        and to look up, match, decode, compare, validate, or generate vehicle files. It also keeps
         local workflow state, file hashes, OneDrive item and version identifiers, and
         diagnostic logs for validation, recovery, and troubleshooting.
       </p>
@@ -330,11 +330,13 @@
         </li>
         <li>
           <strong>Vehicle services:</strong> Ford Service Info and Motorcraft receive requested
-          VINs, any required CAPTCHA response, and Ford-issued session cookies for the matching
-          site when needed for an As-Built download. The app does not read or store Ford
+          VINs, any required CAPTCHA response, and Ford-issued browser session identifiers for
+          the matching site when needed for an As-Built download. These identifiers are stored
+          in cookies, not taken from device hardware. The app does not read or store Ford
           passwords. Ford sign-in pages in Android WebView may load Ford-controlled telemetry;
-          it is not analytics collected by the app. FordPartsGiant may receive a validated
-          Ford or Lincoln VIN when supplemental vehicle details are requested.
+          it is not analytics collected by SyncProgramming.com. An eligible VIN decode or
+          File Matcher operation can send the validated Ford or Lincoln VIN to FordPartsGiant
+          automatically for supplemental vehicle details when online.
         </li>
         <li>
           <strong>Files and diagnostics:</strong> The Android document picker grants access to
@@ -409,8 +411,8 @@
         </li>
         <li>
           <strong>Other destinations:</strong> An enabled supplemental lookup can send a validated
-          Ford or Lincoln VIN to FordPartsGiant. Configured network folders receive the files the
-          operator reads or writes there. If the operator opens a service in an external browser
+          Ford or Lincoln VIN to FordPartsGiant. The app can read and write files in configured
+          network folders. If the operator opens a service in an external browser
           or opens an email draft in a mail client, that service or client handles the information
           provided to it.
         </li>
