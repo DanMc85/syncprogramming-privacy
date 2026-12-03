@@ -7,7 +7,7 @@
   <title>Privacy Policy | SyncProgramming Order Utility</title>
   <meta
     name="description"
-    content="Privacy policy for the iPad and Android editions of SyncProgramming.com Order Processing Utility.">
+    content="Privacy policy for SyncProgramming.com Order Processing Utility on iPad, Android, Windows, macOS, and Linux.">
   <style>
     :root {
       color-scheme: light dark;
@@ -102,18 +102,19 @@
     <header>
       <h1>Privacy Policy</h1>
       <p class="subtitle">
-        SyncProgramming.com Order Processing Utility — iPad and Android Editions
+        SyncProgramming.com Order Processing Utility — iPad, Android, and Desktop Editions
       </p>
       <p class="effective-date">
         <strong>iPad effective date:</strong> August 8, 2026<br>
-        <strong>Android effective date:</strong> December 2, 2026
+        <strong>Android and desktop effective date:</strong> December 2, 2026
       </p>
     </header>
 
     <p>
       This policy covers both editions. The sections below describe the iPad Edition unless
-      otherwise noted. See the <a href="#android-edition">Android Edition</a> section for
-      Android-specific disclosures. The policy changes and contact sections apply to both.
+      otherwise noted. See the <a href="#android-edition">Android Edition</a> or
+      <a href="#desktop-editions">Desktop Editions</a> section for disclosures specific to those
+      apps. The policy changes and contact sections apply to all editions.
     </p>
 
     <p>
@@ -301,8 +302,9 @@
       <p>
         The Android app processes operator-entered information, selected documents, and authorized
         order records. These can include customer names and email addresses, order numbers and
-        statuses, product selections, notes, vehicle details and VINs, As-Built files, and
-        generated programming files. It uses this information to load and fulfill orders and to
+        statuses, purchase and transaction details, product selections, notes, vehicle details and
+        VINs, As-Built files, and generated programming files. It does not take payments or request
+        payment card or bank account numbers. It uses this information to load and fulfill orders and to
         look up, match, decode, compare, validate, or generate vehicle files. It also keeps
         local workflow state, file hashes, OneDrive item and version identifiers, and
         diagnostic logs for validation, recovery, and troubleshooting.
@@ -321,6 +323,10 @@
           uses a connected workflow, OneDrive receives requests for order records, File Matcher
           data, and selected files, and stores files the operator publishes. Microsoft Graph sends
           order messages and attachments to the intended recipients through the connected mailbox.
+          Those messages may include an order number, order date, and payment transaction reference.
+          Microsoft's sign-in library sends Microsoft operational metadata about token requests,
+          including sign-in error codes and library usage, for authentication troubleshooting and
+          service reliability.
         </li>
         <li>
           <strong>Vehicle services:</strong> Ford Service Info and Motorcraft receive requested
@@ -344,10 +350,10 @@
       </ul>
       <p>
         SyncProgramming.com does not sell personal information. The Android app does not
-        include advertising, app analytics, or cross-app tracking.
+        include advertising, a separate app-usage analytics service, or cross-app tracking.
       </p>
 
-      <h3>Security, retention, and choices</h3>
+      <h3 id="android-data-choices">Security, retention, and choices</h3>
       <p>
         The app uses encrypted network connections and keeps working files and diagnostics in
         app-private storage excluded from Android backups. Microsoft Authentication Library
@@ -360,16 +366,88 @@
         the app's saved Ford session and embedded-browser cookies, and clear Android app storage
         or uninstall to remove app-private data. Those steps do not remove files or messages
         already stored in Microsoft 365 or copies exported to other providers. Use the connected
-        account or provider to manage those copies under its retention rules, or contact
-        SyncProgramming.com below for access, correction, or deletion assistance.
+        account or provider to manage those copies under its retention rules. The app connects
+        to existing Microsoft and Ford accounts; it does not create a SyncProgramming.com account.
+        To request access, correction, or deletion of data held by SyncProgramming.com for this
+        edition, email <a href="mailto:Contact@SyncProgramming.com">Contact@SyncProgramming.com</a>.
+        Do not send passwords, tokens, or session cookies with your request.
+      </p>
+    </section>
+
+    <section aria-labelledby="desktop-editions">
+      <h2 id="desktop-editions">Desktop Editions (Windows, macOS, and Linux)</h2>
+      <p>
+        The internal SyncProgramming.com Order Processing Utility uses operator-selected files and
+        folders and configured business storage to load orders and match, decode, compare, validate,
+        and generate vehicle programming files. This can include customer names and email addresses,
+        order and transaction details, notes, VINs, As-Built and other programming files, and
+        records used to validate, recover, or audit processing.
+      </p>
+
+      <h3>Connected desktop features</h3>
+      <ul>
+        <li>
+          <strong>Windows and macOS:</strong> Authorized operators can connect separate Microsoft
+          accounts or roles for OneDrive and email. Microsoft identity and Microsoft Graph process
+          account identifiers, delegated tokens, selected files and metadata, or order messages
+          and attachments for those workflows. Microsoft's authentication library may include
+          operational diagnostics with token requests. Windows uses the operating system's
+          protected Microsoft sign-in broker; macOS uses browser sign-in and Apple Keychain-backed
+          token storage.
+        </li>
+        <li>
+          <strong>Ford services:</strong> When built-in authenticated As-Built downloads are
+          available and enabled, Ford Service Info and Motorcraft receive the requested VIN, any
+          required CAPTCHA response, and their own matching session cookies. Ford's sign-in page
+          handles the password, not the app. Windows protects saved Ford sessions with its
+          Data Protection API (DPAPI); macOS uses Apple Keychain.
+        </li>
+        <li>
+          <strong>Linux:</strong> Built-in Microsoft 365 sign-in and authenticated Ford As-Built
+          downloads are not available. Local tools and supported file workflows remain available.
+          Linux does not save Ford sign-in sessions through the app.
+        </li>
+        <li>
+          <strong>Other destinations:</strong> An enabled supplemental lookup can send a validated
+          Ford or Lincoln VIN to FordPartsGiant. Configured network folders receive the files the
+          operator reads or writes there. If the operator opens a service in an external browser
+          or opens an email draft in a mail client, that service or client handles the information
+          provided to it.
+        </li>
+      </ul>
+      <p>
+        The separately packaged <strong>FL-ABD Utility desktop preview</strong> does not
+        include the internal order-processing, Microsoft Graph, or private File Matcher
+        workflows. Its default configuration does not send VIN enrichment requests or capture
+        Ford session cookies. Its manual As-Built route opens Ford's website in the default
+        browser; the operator can then import the downloaded file.
+      </p>
+
+      <h3>Storage, diagnostics, and choices</h3>
+      <p>
+        Desktop settings, local caches, and logs are kept in per-user application data. Order
+        files and exports may remain in selected local folders, network shares, or OneDrive.
+        Connected Microsoft and Ford services use encrypted network connections. Logs stay
+        local unless the operator chooses to share them. Local logs can include paths and
+        workflow details; use the redacted export when sharing them. Where available, the
+        built-in email and OneDrive log-sharing actions use a bounded, redacted snapshot.
+        SyncProgramming.com does not sell personal information or use it for advertising
+        or cross-app tracking.
+      </p>
+      <p>
+        Operators can disconnect linked roles and clear saved Ford sessions in Settings where
+        those features are available. Uninstalling may leave application data and working files
+        behind. Remove those copies from their storage locations, and use the connected account
+        or storage provider to manage copies already sent or published under its retention rules.
+        Contact SyncProgramming.com below for access, correction, or deletion requests.
       </p>
     </section>
 
     <h2>Changes to this policy</h2>
     <p>
       This policy may be updated when either edition’s features, service providers, or data
-      practices change. This policy was last updated on December 2, 2026, to add the Android
-      Edition.
+      practices change. This policy was last updated on December 2, 2026, to cover Android and
+      the Windows, macOS, and Linux desktop editions.
     </p>
 
     <h2>Contact</h2>
