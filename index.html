@@ -7,7 +7,7 @@
   <title>Privacy Policy | SyncProgramming Order Utility</title>
   <meta
     name="description"
-    content="Privacy policy for SyncProgramming.com Order Processing Utility - iPad Edition.">
+    content="Privacy policy for the iPad and Android editions of SyncProgramming.com Order Processing Utility.">
   <style>
     :root {
       color-scheme: light dark;
@@ -102,10 +102,19 @@
     <header>
       <h1>Privacy Policy</h1>
       <p class="subtitle">
-        SyncProgramming.com Order Processing Utility - iPad Edition
+        SyncProgramming.com Order Processing Utility — iPad and Android Editions
       </p>
-      <p class="effective-date"><strong>Effective date:</strong> August 8, 2026</p>
+      <p class="effective-date">
+        <strong>iPad effective date:</strong> August 8, 2026<br>
+        <strong>Android effective date:</strong> December 2, 2026
+      </p>
     </header>
+
+    <p>
+      This policy covers both editions. The sections below describe the iPad Edition unless
+      otherwise noted. See the <a href="#android-edition">Android Edition</a> section for
+      Android-specific disclosures. The policy changes and contact sections apply to both.
+    </p>
 
     <p>
       This policy explains how the private SyncProgramming.com Order Processing Utility -
@@ -279,10 +288,88 @@
       <li>contact SyncProgramming.com for access, correction, retention, or deletion assistance.</li>
     </ul>
 
+    <section aria-labelledby="android-edition">
+      <h2 id="android-edition">Android Edition</h2>
+      <p>
+        SyncProgramming.com Order Processing Utility — Android Edition is an internal business
+        tool for authorized SyncProgramming.com personnel. It is not directed to children.
+        Local tools such as As-Built decoding and checksum calculation work without connecting
+        a Microsoft or Ford account.
+      </p>
+
+      <h3>Information processed and why</h3>
+      <p>
+        The Android app processes operator-entered information, selected documents, and authorized
+        order records. These can include customer names and email addresses, order numbers and
+        statuses, product selections, notes, vehicle details and VINs, As-Built files, and
+        generated programming files. It uses this information to load and fulfill orders and to
+        look up, match, decode, compare, validate, or generate vehicle files. It also keeps
+        local workflow state, file hashes, OneDrive item and version identifiers, and
+        diagnostic logs for validation, recovery, and troubleshooting.
+      </p>
+      <p>
+        The app uses Internet access for connected workflows and checks network availability to
+        decide whether transfers can proceed. The network-state check does not determine location.
+      </p>
+
+      <h3>When information leaves the device</h3>
+      <ul>
+        <li>
+          <strong>Microsoft 365:</strong> Microsoft sign-in and Microsoft Graph use the operator's
+          account and tenant identifiers, name, email address, and delegated access tokens.
+          Separate OneDrive and email roles are bound to the selected accounts. When the operator
+          uses a connected workflow, OneDrive receives requests for order records, File Matcher
+          data, and selected files, and stores files the operator publishes. Microsoft Graph sends
+          order messages and attachments to the intended recipients through the connected mailbox.
+        </li>
+        <li>
+          <strong>Vehicle services:</strong> Ford Service Info and Motorcraft receive requested
+          VINs, any required CAPTCHA response, and Ford-issued session cookies for the matching
+          site when needed for an As-Built download. The app does not read or store Ford
+          passwords. Ford sign-in pages in Android WebView may load Ford-controlled telemetry;
+          it is not analytics collected by the app. FordPartsGiant may receive a validated
+          Ford or Lincoln VIN when supplemental vehicle details are requested.
+        </li>
+        <li>
+          <strong>Files and diagnostics:</strong> The Android document picker grants access to
+          selected documents, and file exports or shares go to the destination the operator
+          chooses. Logs stay local unless the operator explicitly shares a bounded, redacted
+          copy through email or OneDrive.
+        </li>
+        <li>
+          <strong>This policy page:</strong> GitHub Pages may receive ordinary web-request
+          information. The app does not add order records, VINs, customer information, or
+          credentials to the policy URL.
+        </li>
+      </ul>
+      <p>
+        SyncProgramming.com does not sell personal information. The Android app does not
+        include advertising, app analytics, or cross-app tracking.
+      </p>
+
+      <h3>Security, retention, and choices</h3>
+      <p>
+        The app uses encrypted network connections and keeps working files and diagnostics in
+        app-private storage excluded from Android backups. Microsoft Authentication Library
+        handles token storage. Android Keystore protects the app's Microsoft role bindings and
+        saved Ford session data. Local working files, caches, and logs are retained for operation,
+        recovery, and repeat use and are subject to the app's cleanup limits.
+      </p>
+      <p>
+        Operators can disconnect either Microsoft role in Settings, sign out of Ford to clear
+        the app's saved Ford session and embedded-browser cookies, and clear Android app storage
+        or uninstall to remove app-private data. Those steps do not remove files or messages
+        already stored in Microsoft 365 or copies exported to other providers. Use the connected
+        account or provider to manage those copies under its retention rules, or contact
+        SyncProgramming.com below for access, correction, or deletion assistance.
+      </p>
+    </section>
+
     <h2>Changes to this policy</h2>
     <p>
-      This policy may be updated when the App’s features, service providers, or data practices
-      change. The effective date above identifies the current version.
+      This policy may be updated when either edition’s features, service providers, or data
+      practices change. This policy was last updated on December 2, 2026, to add the Android
+      Edition.
     </p>
 
     <h2>Contact</h2>
