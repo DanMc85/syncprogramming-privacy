@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic Android As-Built Decoder demo. No VIN or customer data. Decoder demonstration only; do not program a vehicle with this file. -->
+<AS_BUILT_DATA>
+  <VEHICLE>
+    <VEHICLE_DATA>
+      <DATA LABEL="7D0-01-01"><CODE>0001</CODE><CODE>0203</CODE><CODE>04E3</CODE></DATA>
+      <DATA LABEL="7D0-01-02"><CODE>0506</CODE><CODE>0708</CODE><CODE>09FD</CODE></DATA>
+      <DATA LABEL="7D0-02-01"><CODE>0000</CODE><CODE>0000</CODE><CODE>00DA</CODE></DATA>
+      <DATA LABEL="7D0-03-01"><CODE>0010</CODE><CODE>2030</CODE><CODE>003B</CODE></DATA>
+      <DATA LABEL="7D0-04-01"><CODE>0100</CODE><CODE>0200</CODE><CODE>03E2</CODE></DATA>
+      <DATA LABEL="7D0-05-01"><CODE>0000</CODE><CODE>0000</CODE><CODE>00DD</CODE></DATA>
+    </VEHICLE_DATA>
+  </VEHICLE>
+</AS_BUILT_DATA>
